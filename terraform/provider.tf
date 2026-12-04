@@ -18,7 +18,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket       = "terraform-state-ostry7-2341789"
+    bucket       = "terraform-state-ostry7-234178924356"
     key          = "infra/terraform.tfstate"
     region       = "eu-north-1"
     encrypt      = true
